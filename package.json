@@ -93,7 +93,7 @@
     "unbuild": "catalog:",
     "vite": "catalog:",
     "vitest": "catalog:",
-    "vue": "^3.5.24",
+    "vue": "^3.5.25",
     "vue-tsc": "catalog:"
   },
   "engines": {
@@ -122,6 +122,6 @@
     ]
   },
   "dependencies": {
-    "xe-utils": "^3.7.9"
+    "xe-utils": "^3.8.0"
   }
 }
